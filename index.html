@@ -5,6 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Evently - Hitta lokala evenemang du kommer älska</title>
+    <meta name="description" content="Upptäck lokala evenemang med Evently. Hitta konserter, marknader, workshops, familjeaktiviteter och mycket mer nära dig.">
+
     <!-- Google Fonts Preconnect and Links for Variable Fonts: Inter and Poppins -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,193 +17,482 @@
 </head>
 
 <body>
+    <!-- Skip link for keyboard navigation -->
+    <a href="#main-content" class="skip-link">
+        Hoppa till huvudinnehållet
+    </a>
+
     <!-- SVGs -->
-
-    <!-- logo icon -->
-    <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"
-        aria-hidden="true">
-        <path
-            d="M12 2c-.4 2.3-1.8 3.7-4.1 4.1C10.2 6.5 11.6 7.9 12 10.2c.4-2.3 1.8-3.7 4.1-4.1-2.3-.4-3.7-1.8-4.1-4.1zM6 10c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3zm12 2c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3z" />
-    </svg>
-
-    <!-- spyglass icon -->
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <circle cx="11" cy="11" r="8"></circle>
-        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-    </svg>
-
-    <!-- hamburger icon -->
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <line x1="4" y1="12" x2="20" y2="12"></line>
-        <line x1="4" y1="6" x2="20" y2="6"></line>
-        <line x1="4" y1="18" x2="20" y2="18"></line>
-    </svg>
-
     <!-- heart icon -->
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+    <!-- <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
         stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path
             d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
         </path>
-    </svg>
+    </svg> -->
 
-    <!-- ticket icon -->
-    <svg class="m-1 text-emerald-800" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path
-            d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v2z">
-        </path>
-        <line x1="9" y1="5" x2="9" y2="19"></line>
-    </svg>
-
-    <!-- people icon -->
-    <svg class="m-1 text-emerald-800" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-        <circle cx="9" cy="7" r="4"></circle>
-        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-    </svg>
-
-    <!-- location icon -->
-    <svg class="m-1 text-emerald-800" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-        <circle cx="12" cy="10" r="3"></circle>
-    </svg>
-
-    <!-- instagram icon -->
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-    </svg>
-
-    <!-- facebook icon -->
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
-    </svg>
-
-    <!-- x icon -->
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path
-            d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
-        </path>
-    </svg>
-
-    <!-- Header -->
+    <!-- HEADER -->
     <header class="header">
-        Evently
+        <div class="container header-layout">
 
-        Hem
-        Evenemang
-        Kategorier
-        Om oss
-        Kontakt
+            <!-- Logo -->
+            <a href="#" class="logo">
 
-        Skapa konto
+                <!-- logo icon -->
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true">
+                    <path d="M12 2c-.4 2.3-1.8 3.7-4.1 4.1C10.2 6.5 11.6 7.9 12 10.2c.4-2.3 1.8-3.7 4.1-4.1-2.3-.4-3.7-1.8-4.1-4.1zM6 10c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3zm12 2c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3z" />
+                </svg>
+                <span>Evently</span>
+            </a>
+
+            <!-- Main navigation -->
+            <nav class="main-nav" aria-label="Huvudnavigation">
+                <ul>
+                    <li><a href="#" aria-current="page">Hem</a></li>
+                    <li><a href="#popular-events">Evenemang</a></li>
+                    <li><a href="#event-search">Kategorier</a></li>
+                    <li><a href="#">Om oss</a></li>
+                    <li><a href="#contact">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header CTA -->
+            <div class="header-cta">
+                <a href="#event-search" class="search-link" aria-label="Sök evenemang">
+                    <!-- spyglass icon -->
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </a>
+
+                <a href="#" class="btn btn-primary btn-create-account">Skapa konto</a>
+
+                <span class="hamburger-icon" aria-hidden="true">
+                    <!-- hamburger icon -->
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="4" y1="12" x2="20" y2="12"></line>
+                        <line x1="4" y1="6" x2="20" y2="6"></line>
+                        <line x1="4" y1="18" x2="20" y2="18"></line>
+                    </svg>
+                </span>
+            </div>
+
+        </div>
     </header>
 
 
-    <!-- Main content -->
-    <main>
-        Upptäck. Upplev. Minns.
+    <!-- MAIN -->
+    <main id="main-content">
 
-        Hitta lokala evenemang du kommer älska
+        <!-- Hero section -->
+        <section class="container hero-layout">
 
-        Från konserter och marknader till workshops och familjeaktiviteter. Upptäck vad som händer nära dig.
+            <!-- Hero content -->
+            <div class="hero-content">
+                <p class="hero-eyebrow">Upptäck. Upplev. Minns.</p>
 
-        Utforska evenemang
-        Se helgens tips
+                <h1>Hitta lokala evenemang du kommer älska</h1>
 
-        Hitta rätt evenemang
+                <p>Från konserter och marknader till workshops och familjeaktiviteter. Upptäck vad som händer nära dig.</p>
 
-        Sökord
-        Kategori
-        Alla kategorier
-        Konsert
-        Marknad
-        Workshop
-        Familj
-        Sport / Hälsa
-        Datum
-        Sök evenemang
+                <div class="hero-cta">
+                    <a href="#popular-events" class="btn btn-primary">Utforska evenemang</a>
+                    <a href="#" class="btn btn-secondary">Se helgens tips</a>
+                </div>
+            </div>
 
-        Populära evenemang
-        Se alla evenemang
+            <!-- Hero images -->
+            <div class="hero-images-layout">
+                <picture class="hero-image-featured">
+                    <source
+                        media="(max-width: 40rem)"
+                        srcset="images/hero-concert-mobile.webp">
+                    <source
+                        media="(max-width: 64rem)"
+                        srcset="images/hero-concert-tablet.webp">
+                    <img
+                        src="images/hero-concert-desktop.webp"
+                        alt="Konsertpublik framför en lila upplyst scen med konfetti">
+                </picture>
 
-        Indie Night med Nova Sun
-        Konsert
-        24 maj
-        Pustervik, Göteborg
+                <picture>
+                    <source
+                        media="(max-width: 40rem)"
+                        srcset="images/hero-city-mobile.webp">
+                    <source
+                        media="(max-width: 64rem)"
+                        srcset="images/hero-city-tablet.webp">
+                    <img
+                        src="images/hero-city-desktop.webp"
+                        alt="Stadsgata med hängande ljusslingor och människor i skymning">
+                </picture>
 
-        Vårmarknad i Slottsskogen
-        Marknad
-        25 maj
-        Slottsskogen, Göteborg
+                <picture>
+                    <source
+                        media="(max-width: 40rem)"
+                        srcset="images/hero-camera-mobile.webp">
+                    <source
+                        media="(max-width: 64rem)"
+                        srcset="images/hero-camera-tablet.webp">
+                    <img
+                        src="images/hero-camera-desktop.webp"
+                        alt="Person som fotograferar bland rosa blommor">
+                </picture>
+            </div>
 
-        Keramikkurs för nybörjare
-        Workshop
-        27 maj
-        Studio Lera, Göteborg
-
-        Barnteater: Den lilla sjöjungfrun
-        Familj
-        31 maj
-        Folkteatern, Göteborg
-
-        Morgonlöpning & frukost
-        Sport
-        1 juni
-        Slottsskogen, Göteborg
-
-
-        Jazzkväll på Vasateatern
-        Konsert
-        3 juni
-        Vasateatern, Göteborg
-
-
-        Gratis & prisvärt
-        Hitta massor av evenemang som är gratis eller snälla mot plånboken.
+        </section>
 
 
-        För alla åldrar
-        Aktiviteter för både stora och små - hitta något som passar hela familjen.
+        <!-- EVENT FORM SEARCH SECTION -->
+        <section class="event-search-wrapper" id="event-search">
+            <div class="container">
+                <h2>Hitta rätt evenemang</h2>
 
-        Nära dig
-        Upptäck evenemang i ditt område och stöd lokala arrangörer.
+                <form class="search-form-layout" role="search">
+                    <div class="form-field">
+                        <label for="keyword">Sökord</label>
+                        <input
+                            type="search"
+                            id="keyword"
+                            name="keyword"
+                            placeholder="Sök på t.ex. konsert, yoga...">
+                    </div>
+
+                    <div class="form-field">
+                        <label for="category">Kategori</label>
+                        <select id="category" name="category">
+                            <option value="">Alla kategorier</option>
+                            <option value="concert">Konsert</option>
+                            <option value="market">Marknad</option>
+                            <option value="workshop">Workshop</option>
+                            <option value="family">Familj</option>
+                            <option value="sport">Sport / Hälsa</option>
+                        </select>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="date">Datum</label>
+                        <input type="date" id="date" name="date">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Sök evenemang
+                    </button>
+                </form>
+            </div>
+        </section>
+
+
+        <!-- EVENTS CARD SECTION -->
+        <section class="container events-wrapper" id="popular-events">
+
+            <div class="events-header">
+                <h2>Populära evenemang</h2>
+                <a href="#">Se alla evenemang</a>
+            </div>
+
+            <div class="event-cards-layout">
+
+                <!-- Event 1 -->
+                <article class="event-card">
+                    <div class="event-image-wrapper">
+                        <img
+                            src="images/event-placeholder.webp"
+                            alt=""
+                            loading="lazy">
+                    </div>
+
+                    <div class="event-text-content">
+                        <div class="event-meta">
+                            <span class="event-category category-concert">Konsert</span>
+                            <time datetime="05-24">24 maj</time>
+                        </div>
+
+                        <h3>Indie Night med Nova Sun</h3>
+                        <p class="event-location">Pustervik, Göteborg</p>
+                    </div>
+                </article>
+
+                <!-- Event 2 -->
+                <article class="event-card">
+                    <div class="event-image-wrapper">
+                        <img
+                            src="images/event-placeholder.webp"
+                            alt=""
+                            loading="lazy">
+                    </div>
+
+                    <div class="event-text-content">
+                        <div class="event-meta">
+                            <span class="event-category category-market">Marknad</span>
+                            <time datetime="05-25">25 maj</time>
+                        </div>
+
+                        <h3>Vårmarknad i Slottsskogen</h3>
+                        <p class="event-location">Slottsskogen, Göteborg</p>
+                    </div>
+                </article>
+
+                <!-- Event 3 -->
+                <article class="event-card">
+                    <div class="event-image-wrapper">
+                        <img
+                            src="images/event-placeholder.webp"
+                            alt=""
+                            loading="lazy">
+                    </div>
+
+                    <div class="event-text-content">
+                        <div class="event-meta">
+                            <span class="event-category category-workshop">Workshop</span>
+                            <time datetime="05-27">27 maj</time>
+                        </div>
+
+                        <h3>Keramikkurs för nybörjare</h3>
+                        <p class="event-location">Studio Lera, Göteborg</p>
+                    </div>
+                </article>
+
+                <!-- Event 4 -->
+                <article class="event-card">
+                    <div class="event-image-wrapper">
+                        <img
+                            src="images/event-placeholder.webp"
+                            alt=""
+                            loading="lazy">
+                    </div>
+
+                    <div class="event-text-content">
+                        <div class="event-meta">
+                            <span class="event-category category-family">Familj</span>
+                            <time datetime="05-31">31 maj</time>
+                        </div>
+
+                        <h3>Barnteater: Den lilla sjöjungfrun</h3>
+                        <p class="event-location">Folkteatern, Göteborg</p>
+                    </div>
+                </article>
+
+                <!-- Event 5 -->
+                <article class="event-card">
+                    <div class="event-image-wrapper">
+                        <img
+                            src="images/event-placeholder.webp"
+                            alt=""
+                            loading="lazy">
+                    </div>
+
+                    <div class="event-text-content">
+                        <div class="event-meta">
+                            <span class="event-category category-sport">Sport</span>
+                            <time datetime="06-01">1 juni</time>
+                        </div>
+
+                        <h3>Morgonlöpning &amp; frukost</h3>
+                        <p class="event-location">Slottsskogen, Göteborg</p>
+                    </div>
+                </article>
+
+                <!-- Event 6 -->
+                <article class="event-card">
+                    <div class="event-image-wrapper">
+                        <img
+                            src="images/event-placeholder.webp"
+                            alt=""
+                            loading="lazy">
+                    </div>
+
+                    <div class="event-text-content">
+                        <div class="event-meta">
+                            <span class="event-category category-concert">Konsert</span>
+                            <time datetime="06-03">3 juni</time>
+                        </div>
+
+                        <h3>Jazzkväll på Vasateatern</h3>
+                        <p class="event-location">Vasateatern, Göteborg</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- BENEFIT SECTION -->
+        <section class="benefits" aria-labelledby="benefits-heading">
+
+            <h2 id="benefits-heading" class="visually-hidden">
+                Fördelar med Evently
+            </h2>
+
+            <div class="container benefits-layout">
+
+                <!-- Benefit item 1: Affordable events -->
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <!-- ticket icon -->
+                        <svg width="24" height="24" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v2z"></path>
+                            <line x1="9" y1="5" x2="9" y2="19"></line>
+                        </svg>
+                    </div>
+
+                    <div class="benefit-text-content">
+                        <h3>Gratis &amp; prisvärt</h3>
+                        <p>Hitta massor av evenemang som är gratis eller snälla mot plånboken.</p>
+                    </div>
+                </div>
+
+                <!-- Benefit item 2: Events for all ages -->
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <!-- people icon -->
+                        <svg width="24" height="24" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+
+                    <div class="benefit-text-content">
+                        <h3>För alla åldrar</h3>
+                        <p>Aktiviteter för både stora och små - hitta något som passar hela familjen.</p>
+                    </div>
+                </div>
+
+                <!-- Benefit item 3: Local events -->
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <!-- location icon -->
+                        <svg width="24" height="24" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                    </div>
+
+                    <div class="benefit-text-content">
+                        <h3>Nära dig</h3>
+                        <p>Upptäck evenemang i ditt område och stöd lokala arrangörer.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
     </main>
 
-    <!-- Footer -->
-    <footer>
-        Evently
-        Evently samlar lokala evenemang så att du enkelt kan upptäcka, planera och dela upplevelser som berikar din
-        vardag.
 
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-layout">
 
-        Utforska
-        Alla evenemang
-        Kategorier
-        Helgens tips
-        Populära
+            <!-- Brand and social media -->
+            <div class="footer-brand">
+                <!-- logo icon -->
+                <a href="#" class="logo">
+                    <svg width="32" height="32" viewBox="0 0 24 24"
+                        fill="currentColor" xmlns="http://www.w3.org/2000/svg"
+                        aria-hidden="true">
+                        <path d="M12 2c-.4 2.3-1.8 3.7-4.1 4.1C10.2 6.5 11.6 7.9 12 10.2c.4-2.3 1.8-3.7 4.1-4.1-2.3-.4-3.7-1.8-4.1-4.1zM6 10c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3zm12 2c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3z" />
+                    </svg>
+                    <span>Evently</span>
+                </a>
 
-        Om Evently
-        Om oss
-        För arrangörer
-        Vanliga frågor
-        Nyheter
+                <p>Evently samlar lokala evenemang så att du enkelt kan upptäcka, planera och dela upplevelser som berikar din vardag.</p>
 
-        Kontakt
-        info@evently.se
-        031-123 45 67
-        Stora Badhusgatan 18
-        411 21 Göteborg
+                <ul class="social-links">
+                    <li>
+                        <!-- instagram icon -->
+                        <a href="#" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                    </li>
+
+                    <li>
+                        <!-- facebook icon -->
+                        <a href="#" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                    </li>
+
+                    <li>
+                        <!-- x icon -->
+                        <a href="#" aria-label="X (Twitter)">
+                            <svg width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Explore navigation -->
+            <nav class="footer-nav" aria-labelledby="footer-explore-heading">
+                <h2 id="footer-explore-heading">Utforska</h2>
+
+                <ul>
+                    <li><a href="#">Alla evenemang</a></li>
+                    <li><a href="#event-search">Kategorier</a></li>
+                    <li><a href="#">Helgens tips</a></li>
+                    <li><a href="#popular-events">Populära</a></li>
+                </ul>
+            </nav>
+
+            <!-- About navigation -->
+            <nav class="footer-nav" aria-labelledby="footer-about-heading">
+                <h2 id="footer-about-heading">Om Evently</h2>
+
+                <ul>
+                    <li><a href="#">Om oss</a></li>
+                    <li><a href="#">För arrangörer</a></li>
+                    <li><a href="#">Vanliga frågor</a></li>
+                    <li><a href="#">Nyheter</a></li>
+                </ul>
+            </nav>
+
+            <!-- Contact information -->
+            <div class="footer-contact" id="contact">
+                <h2>Kontakt</h2>
+
+                <address>
+                    <ul>
+                        <li><a href="mailto:info@evently.se">info@evently.se</a></li>
+                        <li><a href="tel:+46311234567">031-123 45 67</a></li>
+                        <li>Stora Badhusgatan 18</li>
+                        <li>411 21 Göteborg</li>
+                    </ul>
+                </address>
+            </div>
+
+        </div>
     </footer>
 
 </body>
