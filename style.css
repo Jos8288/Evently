@@ -46,6 +46,7 @@
     --color-border: var(--gray-300);
     --color-focus: var(--purple-600);
 
+    --color-card-border: var(--gray-100);
     --color-search-bg: var(--purple-100);
     --color-benefits-bg: var(--mint-50);
     --color-benefit-icon-bg: var(--mint-200);
@@ -90,6 +91,9 @@
     --radius-md: 0.75rem;
     --radius-lg: 1rem;
     --radius-full: 999rem;
+
+    /* Shadows */
+    --shadow-card: 0 0.125rem 0.5rem rgb(0 0 0 / 8%);
 
     /* Transitions */
     --transition: 200ms ease;
@@ -155,7 +159,7 @@ h3 {
     font-family: var(--font-family-heading);
     font-weight: var(--font-weight-bold);
     line-height: var(--line-height-heading);
-    text-wrap: balance;
+    text-wrap: balance; /* Avoids uneven line lengths in headings */
 }
 
 h1 {
@@ -219,21 +223,21 @@ p {
 .btn-primary {
     background-color: var(--color-primary);
     color: var(--white);
-}
 
-.btn-primary:hover {
-    background-color: var(--color-primary-hover);
+    &:hover {
+        background-color: var(--color-primary-hover);
+    }
 }
 
 .btn-secondary {
     background-color: transparent;
     color: var(--color-primary);
     border-color: var(--color-primary);
-}
 
-.btn-secondary:hover {
-    background-color: var(--color-primary);
-    color: var(--white);
+    &:hover {
+        background-color: var(--color-primary);
+        color: var(--white);
+    }
 }
 
 /* Skip link */
@@ -312,9 +316,8 @@ p {
     color: var(--color-primary-hover);
 }
 
-/* Icon hidden on desktop */
 .hamburger-icon {
-    display: none;
+    display: none; /* Icon hidden on desktop */
 }
 
 
@@ -324,7 +327,7 @@ p {
 
 .hero-layout {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr)); /* Prevents content from stretching the columns */
     gap: var(--space-3xl);
     padding-block: var(--space-2xl);
 }
@@ -352,14 +355,11 @@ p {
     gap: var(--space-md);
 }
 
-/* Hero images using grid: 
-- Named grid areas make the image layout easier to read 
-  and rearrange for different screen sizes. */
 .hero-images-layout {
     display: grid;
     grid-template-columns: 3fr 2fr;
     grid-template-rows: repeat(2, minmax(0, 1fr));
-    grid-template-areas:
+    grid-template-areas: /* Named grid areas make the image layout easier to read and rearrange. */
         "image-1 image-2"
         "image-1 image-3";
     gap: var(--space-sm);
@@ -384,8 +384,291 @@ p {
 
 
 /* ==========================================
-    CSS FROM BEFORE
+    EVENT FORM SEARCH SECTION
    ========================================== */
+
+.event-search-wrapper {
+    background-color: var(--color-search-bg);
+    padding-block: var(--space-xl);
+}
+
+.event-search-wrapper h2 {
+    font-size: var(--font-size-h3);
+    margin-block-end: var(--space-md);
+}
+
+/* Search form layout */
+.search-form-layout {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
+    align-items: end;
+    gap: var(--space-lg);
+}
+
+/* Form fields */
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.form-field label {
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+}
+
+.form-field input,
+.form-field select {
+    inline-size: 100%;
+    min-inline-size: 0; /* Allows form fields to shrink within the grid */
+    padding-block: var(--space-sm);
+    padding-inline: var(--space-md);
+    background-color: var(--white);
+    border: var(--border-width) solid var(--color-border);
+    border-radius: var(--radius-sm);
+}
+
+
+/* ==========================================
+    EVENT CARDS SECTION
+   ========================================== */
+
+.events-wrapper {
+    padding-block: var(--space-xl);
+}
+
+/* Section heading */
+.events-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-block-end: var(--space-md);
+
+    a {
+        color: var(--color-primary);
+        font-size: var(--font-size-sm);
+        font-weight: var(--font-weight-medium);
+        transition: color var(--transition);
+
+        &:hover {
+            color: var(--color-primary-hover);
+        }
+    }
+}
+
+.event-cards-layout {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-md);
+}
+
+.event-card {
+    border: var(--border-width) solid var(--color-card-border);
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-card);
+    overflow: hidden; /* Keeps images within the rounded corners */
+}
+
+/* Using grid stacking to place icon over image instead of using absolute positioning. */
+.event-image-wrapper {
+    display: grid;
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+    aspect-ratio: 2 / 1;
+
+    img,
+    .favorite-icon {
+        grid-area: 1 / 1;
+    }
+
+    .favorite-icon {
+        align-self: start;
+        justify-self: end;
+        margin: var(--space-sm);
+        color: var(--white);
+    }
+}
+
+/* Event information */
+.event-text-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    padding: var(--space-md);
+
+    .event-location {
+        font-size: var(--font-size-sm);
+    }
+}
+
+.event-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+}
+
+/* Each category has its own colors but shares the same label styling. */
+.event-category {
+    font-weight: var(--font-weight-medium);
+    text-transform: uppercase;
+    padding-inline: var(--space-sm);
+
+    &.category-concert {
+        background-color: var(--purple-200);
+        color: var(--purple-800);
+    }
+
+    &.category-market {
+        background-color: var(--emerald-100);
+        color: var(--emerald-800);
+    }
+
+    &.category-workshop {
+        background-color: var(--orange-100);
+        color: var(--orange-800);
+    }
+
+    &.category-family {
+        background-color: var(--pink-100);
+        color: var(--pink-800);
+    }
+
+    &.category-sport {
+        background-color: var(--blue-100);
+        color: var(--blue-800);
+    }
+}
+
+
+/* ==========================================
+    BENEFITS SECTION
+   ========================================== */
+
+.benefits {
+    background-color: var(--color-benefits-bg);
+    padding-block: var(--space-3xl);
+}
+
+.benefits-layout {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-xl);
+}
+
+.benefit-item {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-md);
+}
+
+.benefit-icon {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0; /* Prevents the circle from shrinking */
+    inline-size: 4rem;
+    aspect-ratio: 1;
+    background-color: var(--color-benefit-icon-bg);
+    border-radius: var(--radius-full);
+}
+
+.benefit-text-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+
+    p {
+        font-size: var(--font-size-sm);
+    }
+}
+
+
+/* ==========================================
+    FOOTER
+   ========================================== */
+
+.footer {
+    background-color: var(--color-footer-bg);
+    color: var(--color-footer-text);
+    padding-block: var(--space-3xl);
+    font-size: var(--font-size-sm);
+
+    p {
+        color: inherit;
+    }
+
+    h2 {
+        font-size: var(--font-size-sm);
+        font-weight: var(--font-weight-semibold);
+        text-transform: uppercase;
+        margin-block-end: var(--space-sm);
+    }
+
+    a {
+        transition: color var(--transition);
+
+        &:hover {
+            color: var(--white);
+        }
+    }
+
+    :focus-visible {
+        outline-color: var(--white);
+    }
+}
+
+/* The brand column is twice as wide as the other columns. */
+.footer-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) repeat(3, minmax(0, 1fr));
+    gap: var(--space-xl);
+}
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-md);
+
+    .logo {
+        color: var(--white);
+    }
+
+    p {
+        max-inline-size: 32ch;
+    }
+}
+
+/* Social media icons */
+.social-links {
+    display: flex;
+    gap: var(--space-md);
+
+    a {
+        display: grid;
+        place-items: center;
+        inline-size: 2.5rem;
+        aspect-ratio: 1;
+        border: var(--border-width) solid currentColor;
+        border-radius: var(--radius-full);
+    }
+}
+
+/* Footer navigation and contact information */
+.footer-nav,
+.footer-contact {
+    ul {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-sm);
+    }
+}
+
+
+/* ==========================================
+    CUSTOM SCROLLBAR
+   ========================================== */
+
 /* Custom premium scrollbar */
 ::-webkit-scrollbar {
     width: 10px;
@@ -406,40 +689,9 @@ p {
 }
 
 
-/* Kevin Powell's content-grid layout pattern */
-/*
-See these for more info:
-https://www.youtube.com/watch?v=c13gpBrnGEw
-https://www.youtube.com/watch?v=cf-J4ffMBfo
-*/
-.content-grid {
-    --padding-inline: calc(var(--spacing) * 6);
-    --content-max-width: 75rem;
-    --breakout-max-width: 85rem;
-
-    --breakout-size: calc((var(--breakout-max-width) - var(--content-max-width)) / 2);
-
-    display: grid;
-    grid-template-columns:
-        [full-width-start] minmax(var(--padding-inline), 1fr) [breakout-start] minmax(0, var(--breakout-size)) [content-start] minmax(min(100% - (var(--padding-inline) * 2), var(--content-max-width)), 1fr) [content-end] minmax(0, var(--breakout-size)) [breakout-end] minmax(var(--padding-inline), 1fr) [full-width-end];
-}
-
-.content-grid> :not(.breakout, .full-width),
-.full-width> :not(.breakout, .full-width) {
-    grid-column: content;
-}
-
-.content-grid>.breakout {
-    grid-column: breakout;
-}
-
-.content-grid>.full-width {
-    grid-column: full-width;
-
-    display: grid;
-    grid-template-columns: inherit;
-}
-
+/* ==========================================
+    ACCESSIBILITY UTILITIES
+   ========================================== */
 
 /* Screen-reader utility (Visually Hidden) */
 .visually-hidden {
