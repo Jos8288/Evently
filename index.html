@@ -22,15 +22,6 @@
         Hoppa till huvudinnehållet
     </a>
 
-    <!-- SVGs -->
-    <!-- heart icon -->
-    <!-- <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path
-            d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
-        </path>
-    </svg> -->
-
     <!-- HEADER -->
     <header class="header">
         <div class="container header-layout">
@@ -84,7 +75,6 @@
         </div>
     </header>
 
-
     <!-- MAIN -->
     <main id="main-content">
 
@@ -107,7 +97,7 @@
 
             <!-- Hero images -->
             <div class="hero-images-layout">
-                <picture class="hero-image-featured">
+                <picture class="hero-image-1">
                     <source
                         media="(max-width: 40rem)"
                         srcset="images/hero-concert-mobile.webp">
@@ -119,7 +109,7 @@
                         alt="Konsertpublik framför en lila upplyst scen med konfetti">
                 </picture>
 
-                <picture>
+                <picture class="hero-image-2">
                     <source
                         media="(max-width: 40rem)"
                         srcset="images/hero-city-mobile.webp">
@@ -131,7 +121,7 @@
                         alt="Stadsgata med hängande ljusslingor och människor i skymning">
                 </picture>
 
-                <picture>
+                <picture class="hero-image-3">
                     <source
                         media="(max-width: 40rem)"
                         srcset="images/hero-camera-mobile.webp">
@@ -146,23 +136,22 @@
 
         </section>
 
-
         <!-- EVENT FORM SEARCH SECTION -->
         <section class="event-search-wrapper" id="event-search">
             <div class="container">
                 <h2>Hitta rätt evenemang</h2>
 
                 <form class="search-form-layout" role="search">
-                    <div class="form-field">
+                    <div class="form-field form-keyword">
                         <label for="keyword">Sökord</label>
                         <input
                             type="search"
                             id="keyword"
                             name="keyword"
-                            placeholder="Sök på t.ex. konsert, yoga...">
+                            placeholder="Sök på t.ex. konsert...">
                     </div>
 
-                    <div class="form-field">
+                    <div class="form-field form-category">
                         <label for="category">Kategori</label>
                         <select id="category" name="category">
                             <option value="">Alla kategorier</option>
@@ -174,7 +163,7 @@
                         </select>
                     </div>
 
-                    <div class="form-field">
+                    <div class="form-field form-date">
                         <label for="date">Datum</label>
                         <input type="date" id="date" name="date">
                     </div>
@@ -186,13 +175,12 @@
             </div>
         </section>
 
-
         <!-- EVENTS CARD SECTION -->
         <section class="container events-wrapper" id="popular-events">
 
             <div class="events-header">
                 <h2>Populära evenemang</h2>
-                <a href="#">Se alla evenemang</a>
+                <a href="#">Se alla evenemang -></a>
             </div>
 
             <div class="event-cards-layout">
@@ -201,9 +189,16 @@
                 <article class="event-card">
                     <div class="event-image-wrapper">
                         <img
-                            src="images/event-placeholder.webp"
-                            alt=""
+                            src="images/event-concert.webp"
+                            alt="Konsertpublik med uppsträckta händer framför en blå upplyst scen"
                             loading="lazy">
+
+                        <svg class="favorite-icon" width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" aria-hidden="true">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
                     </div>
 
                     <div class="event-text-content">
@@ -221,9 +216,16 @@
                 <article class="event-card">
                     <div class="event-image-wrapper">
                         <img
-                            src="images/event-placeholder.webp"
-                            alt=""
+                            src="images/event-market.webp"
+                            alt="Grönskande skog med en solbelyst gångväg och träbyggnader"
                             loading="lazy">
+
+                        <svg class="favorite-icon" width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" aria-hidden="true">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
                     </div>
 
                     <div class="event-text-content">
@@ -241,9 +243,16 @@
                 <article class="event-card">
                     <div class="event-image-wrapper">
                         <img
-                            src="images/event-placeholder.webp"
-                            alt=""
+                            src="images/event-pottery.webp"
+                            alt="Händer som formar en lerkruka på en drejskiva"
                             loading="lazy">
+
+                        <svg class="favorite-icon" width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" aria-hidden="true">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
                     </div>
 
                     <div class="event-text-content">
@@ -261,9 +270,16 @@
                 <article class="event-card">
                     <div class="event-image-wrapper">
                         <img
-                            src="images/event-placeholder.webp"
-                            alt=""
+                            src="images/event-theatre.webp"
+                            alt="Skådespelare i färgglada kostymer på en teaterscen"
                             loading="lazy">
+
+                        <svg class="favorite-icon" width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" aria-hidden="true">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
                     </div>
 
                     <div class="event-text-content">
@@ -281,9 +297,16 @@
                 <article class="event-card">
                     <div class="event-image-wrapper">
                         <img
-                            src="images/event-placeholder.webp"
-                            alt=""
+                            src="images/event-running.webp"
+                            alt="Löpare på en gångväg i soluppgången"
                             loading="lazy">
+
+                        <svg class="favorite-icon" width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" aria-hidden="true">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
                     </div>
 
                     <div class="event-text-content">
@@ -301,9 +324,16 @@
                 <article class="event-card">
                     <div class="event-image-wrapper">
                         <img
-                            src="images/event-placeholder.webp"
-                            alt=""
+                            src="images/event-jazz.webp"
+                            alt="Jazzband som spelar framför en röd scenridå med en lysande jazzskylt"
                             loading="lazy">
+
+                        <svg class="favorite-icon" width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" aria-hidden="true">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
                     </div>
 
                     <div class="event-text-content">
@@ -319,7 +349,6 @@
 
             </div>
         </section>
-
 
         <!-- BENEFIT SECTION -->
         <section class="benefits" aria-labelledby="benefits-heading">
@@ -393,7 +422,6 @@
         </section>
 
     </main>
-
 
     <!-- FOOTER -->
     <footer class="footer">
