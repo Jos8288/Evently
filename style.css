@@ -125,8 +125,9 @@ body {
 }
 
 img {
-    max-inline-size: 100%;
-    block-size: auto;
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: cover;
     display: block;
 }
 
@@ -170,6 +171,7 @@ h3 {
 }
 
 p {
+    color: var(--color-text-muted);
     text-wrap: pretty;
 }
 
@@ -313,6 +315,71 @@ p {
 /* Icon hidden on desktop */
 .hamburger-icon {
     display: none;
+}
+
+
+/* ==========================================
+    HERO SECTION
+   ========================================== */
+
+.hero-layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-3xl);
+    padding-block: var(--space-2xl);
+}
+
+/* Hero text content */
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-md);
+}
+
+.hero-eyebrow {
+    background-color: var(--purple-200);
+    color: var(--color-primary);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    text-transform: uppercase;
+    padding-block: var(--space-xs);
+    padding-inline: var(--space-sm);
+}
+
+.hero-cta {
+    display: flex;
+    gap: var(--space-md);
+}
+
+/* Hero images using grid: 
+- Named grid areas make the image layout easier to read 
+  and rearrange for different screen sizes. */
+.hero-images-layout {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+        "image-1 image-2"
+        "image-1 image-3";
+    gap: var(--space-sm);
+    aspect-ratio: 5 / 4;
+}
+
+.hero-image-1 {
+    grid-area: image-1;
+}
+
+.hero-image-2 {
+    grid-area: image-2;
+}
+
+.hero-image-3 {
+    grid-area: image-3;
+}
+
+.hero-images-layout img {
+    border-radius: var(--radius-sm);
 }
 
 
