@@ -50,7 +50,6 @@
     --color-search-bg: var(--purple-100);
     --color-benefits-bg: var(--mint-50);
     --color-benefit-icon-bg: var(--mint-200);
-    --color-benefit-icon: var(--emerald-800);
     --color-footer-bg: var(--gray-950);
     --color-footer-text: var(--gray-300);
 
@@ -88,8 +87,6 @@
     /* Border and radius */
     --border-width: 0.0625rem;
     --radius-sm: 0.5rem;
-    --radius-md: 0.75rem;
-    --radius-lg: 1rem;
     --radius-full: 999rem;
 
     /* Shadows */
@@ -316,8 +313,9 @@ p {
     color: var(--color-primary-hover);
 }
 
+/* Icon hidden on desktop */
 .hamburger-icon {
-    display: none; /* Icon hidden on desktop */
+    display: none;
 }
 
 
@@ -355,11 +353,14 @@ p {
     gap: var(--space-md);
 }
 
+/* Hero images using grid: 
+- Named grid areas make the image layout easier to read 
+  and rearrange for different screen sizes. */
 .hero-images-layout {
     display: grid;
-    grid-template-columns: 3fr 2fr;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
     grid-template-rows: repeat(2, minmax(0, 1fr));
-    grid-template-areas: /* Named grid areas make the image layout easier to read and rearrange. */
+    grid-template-areas:
         "image-1 image-2"
         "image-1 image-3";
     gap: var(--space-sm);
@@ -469,7 +470,8 @@ p {
     overflow: hidden; /* Keeps images within the rounded corners */
 }
 
-/* Using grid stacking to place icon over image instead of using absolute positioning. */
+/* Grid stacking places the heart over the image
+   without using absolute positioning. */
 .event-image-wrapper {
     display: grid;
     grid-template: minmax(0, 1fr) / minmax(0, 1fr);
@@ -657,6 +659,8 @@ p {
 /* Footer navigation and contact information */
 .footer-nav,
 .footer-contact {
+    overflow-wrap: anywhere;
+
     ul {
         display: flex;
         flex-direction: column;
@@ -704,4 +708,158 @@ p {
     clip: rect(0, 0, 0, 0);
     white-space: nowrap;
     border: 0;
+}
+
+
+/* ==========================================
+    TABLET LAYOUT
+   ========================================== */
+
+@media (max-width: 64rem) {
+
+    /* Header */
+    .main-nav,
+    .btn-create-account {
+        display: none;
+    }
+
+    .hamburger-icon {
+        display: flex;
+        color: var(--color-primary);
+    }
+
+    /* Hero: text above a single row of images */
+    .hero-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-xl);
+    }
+
+    .hero-images-layout {
+        grid-template-columns: minmax(0, 5fr) minmax(0, 3fr) minmax(0, 4fr);
+        grid-template-rows: minmax(0, 1fr);
+        grid-template-areas: "image-1 image-2 image-3";
+        aspect-ratio: 5 / 2;
+    }
+
+    /* Search form: named areas create two rows with different field widths. */
+    .event-search-wrapper .container {
+        padding-inline: var(--space-3xl);
+    }
+
+    .search-form-layout {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        grid-template-areas:
+            "keyword keyword category category"
+            "date date date search";
+
+        .form-keyword {
+            grid-area: keyword;
+        }
+
+        .form-category {
+            grid-area: category;
+        }
+
+        .form-date {
+            grid-area: date;
+        }
+
+        .btn {
+            grid-area: search;
+            padding-inline: var(--space-sm);
+        }
+    }
+
+    /* Event cards */
+    .event-cards-layout {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Benefits: icons above the centered text */
+    .benefit-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: var(--space-lg);
+    }
+
+    /* Footer */
+    .footer-layout {
+        gap: var(--space-lg);
+    }
+}
+
+
+/* ==========================================
+    MOBILE LAYOUT
+   ========================================== */
+
+@media (max-width: 40rem) {
+
+    /* Hero */
+    .hero-layout {
+        padding-block: var(--space-xl);
+        gap: var(--space-lg);
+    }
+
+    .hero-cta {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-sm);
+    }
+
+    .hero-images-layout {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        aspect-ratio: 3 / 1;
+    }
+
+    /* Reuse the named form areas in a single column. */
+    .event-search-wrapper .container {
+        padding-inline: var(--space-xl);
+    }
+
+    .search-form-layout {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "keyword"
+            "category"
+            "date"
+            "search";
+        gap: var(--space-md);
+    }
+
+    /* Event cards */
+    .events-header {
+        align-items: flex-end;
+        gap: var(--space-sm);
+
+        a {
+            text-align: end;
+        }
+    }
+
+    .event-cards-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    /* Benefits */
+    .benefits-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-2xl);
+    }
+
+    .benefit-item {
+        max-inline-size: 30ch;
+        margin-inline: auto;
+    }
+
+    /* The brand and contact sections occupy both footer columns. */
+    .footer-layout {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footer-brand,
+    .footer-contact {
+        grid-column: 1 / -1;
+    }
 }
